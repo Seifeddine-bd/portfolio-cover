@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ff4b1f" />
+
+    <title>Kounach — Car Accessories POS — Seifeddine BIAD</title>
+    <meta name="description" content="Offline-first desktop point of sale for car accessories retail: barcode selling, SKU-level stock, vehicle fitments, suppliers and purchase orders, expenses, soft-delete recovery and a full audit trail." />
+    <meta name="author" content="Seifeddine BIAD" />
+    <link rel="canonical" href="https://seifeddinebd.dev/projects/kounach/" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Seifeddine BIAD" />
+    <meta property="og:title" content="Kounach — Car Accessories POS — Seifeddine BIAD" />
+    <meta property="og:description" content="Offline-first desktop point of sale for car accessories retail: barcode selling, SKU-level stock, vehicle fitments, suppliers and purchase orders, expenses, soft-delete recovery and a full audit trail." />
+    <meta property="og:url" content="https://cover.seifeddinebd.dev/projects/kounach/" />
+    <meta property="og:image" content="https://cover.seifeddinebd.dev/og-cover.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon-HzifAiCF.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-mv9wlvHz.png" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon-Cl_l6z4Z.png" />
+
+    <!-- No other colour while the stylesheet is on its way. -->
+    <style>
+      html { background: #ff4b1f; }
+    </style>
+
+    <!-- So that the first drawing has its typeface already. For Arabic the script
+         below lets it through where the page is going to be in Arabic. -->
+    <link rel="preload" as="font" type="font/woff2" href="/assets/archivo-latin-DY7AcnAa.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/assets/alexandria-arabic-BMWQQIfH.woff2" crossorigin media="not all" data-arabic />
+
+    <!-- Runs before the first drawing. Animations follow the device setting until
+         the visitor chooses with the button on the page. Stylesheets and scripts
+         read this attribute, not the setting. -->
+    <script>
+      (function () {
+        var root = document.documentElement
+        var still = window.matchMedia('(prefers-reduced-motion: reduce)')
+        var set = function () {
+          var chosen = null
+          try {
+            chosen = localStorage.getItem('portfolio-motion')
+          } catch (e) {
+            /* storage blocked: the device decides */
+          }
+          root.dataset.motion = chosen || (still.matches ? 'off' : 'on')
+        }
+        set()
+        still.addEventListener('change', set)
+
+        /* The language of the page, as src/i18n will find it. */
+        var language = navigator.language
+        try {
+          language = localStorage.getItem('i18nextLng') || language
+        } catch (e) {
+          /* storage blocked: the browser decides */
+        }
+        if (/^ar/.test(language)) {
+          document.querySelectorAll('[data-arabic]').forEach(function (link) {
+            link.media = 'all'
+          })
+        }
+
+        /* The browser animates a change of page by itself, so it is told here. */
+        window.addEventListener('pageswap', function (event) {
+          if (event.viewTransition && root.dataset.motion === 'off') event.viewTransition.skipTransition()
+        })
+      })()
+    </script>
+
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Kounach — Car Accessories POS","description":"Offline-first desktop point of sale for car accessories retail: barcode selling, SKU-level stock, vehicle fitments, suppliers and purchase orders, expenses, soft-delete recovery and a full audit trail.","url":"https://seifeddinebd.dev/projects/kounach/","author":{"@type":"Person","name":"Seifeddine BIAD","url":"https://seifeddinebd.dev/"}}</script>
+
+    <!-- In the head, because only there may it hold the first drawing back. -->
+    <script type="module" blocking="render" crossorigin src="/assets/i18n-B0sndKKD.js"></script>
+    <script type="module" blocking="render" crossorigin src="/assets/react-DgnX68cR.js"></script>
+    <script type="module" blocking="render" crossorigin src="/assets/main-B57Uq7Js.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-v-w4M9rS.css">
+  </head>
+  <body>
+    <div id="root" data-project-slug="kounach"></div>
+    <noscript>
+      This portfolio needs JavaScript to display. You can reach Seifeddine BIAD at
+      biadsifou2001@gmail.com or github.com/Seifeddine-bd.
+    </noscript>
+  </body>
+</html>

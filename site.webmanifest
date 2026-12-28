@@ -1,0 +1,14 @@
+{
+  "name": "Seifeddine BIAD — AI Engineer & Software Developer",
+  "short_name": "Seifeddine BIAD",
+  "description": "Portfolio of Seifeddine BIAD, AI Engineer and Software Developer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#00543a",
+  "theme_color": "#00543a",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/favicon.png", "sizes": "32x32", "type": "image/png" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
